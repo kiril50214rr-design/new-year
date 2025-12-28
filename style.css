@@ -1,6 +1,7 @@
 body {
   margin: 0;
   padding: 0;
+  overflow: hidden;
 }
 main {
   background-image: url("./img/3373811299_w1280_h640_3373811299.webp");

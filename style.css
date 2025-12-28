@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+main {
+  background-image: url("./img/3373811299_w1280_h640_3373811299.webp");
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+header {
+  background-color: blue;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h1 {
+  margin: 0;
+  color: white;
+  font-family: "Rubik Gemstones", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+h2 {
+  color: blue;
+  font-family: "Rubik Gemstones", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+p {
+  color: blue;
+  font-family: "Rubik Gemstones", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+footer {
+  background-color: blue;
+  height: 100px;
+}
+.wrapper {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.wrapper img {
+  position: relative;
+  left: -2000px;
+  width: 30%;
+  object-fit: contain;
+  transition: all 1s linear;
+}
+.poem {
+  width: 30%;
+}
+.fv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+.fo {
+  position: absolute;
+  top: -2000px;
+  transition: all 3s linear;
+  width: 200px;
+}
+@media (max-width: 1024px) {
+  .wrapper {
+    flex-direction: column;
+  }
+  .wrapper img {
+    width: 90%;
+    left: -1000px;
+  }
+  .poem {
+    width: 90%;
+  }
+}
+@media (max-width: 768px) {
+  iframe {
+    width: 100%;
+  }
+}
